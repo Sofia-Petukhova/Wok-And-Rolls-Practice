@@ -1,0 +1,9 @@
+:root:has(#theme:checked) {
+  --ink: #f9f6ff;
+  --violet: #c990ff;
+  --paper: #272332;
+  --line: #514959;
+  --page-bg: #16131c;
+  --header-bg: #502480;
+  --action-bg: #8324c6;
+}
