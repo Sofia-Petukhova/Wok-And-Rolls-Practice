@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Меню Wok And Rolls. Роллы, сеты и вок с доставкой в Красноярске."
+    />
+    <meta name="keywords" content="роллы, доставка, вок, сеты, Красноярск" />
+    <title>Меню | Wok And Rolls</title>
+    <link rel="icon" href="img/favicon.ico" />
+    <link rel="stylesheet" href="vendor/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
+    <header class="mast">
+      <div class="wrap head">
+        <a class="brand" href="#top">
+          <img width="72" height="72" src="img/logo.png" alt="Ролл и палочки" />
+          <div>
+            <h1>Wok And Rolls</h1>
+            <p>Роллы, сеты и вок с доставкой</p>
+          </div>
+        </a>
+        <div class="tools">
+          <nav aria-label="Оглавление">
+            <ul class="toc">
+              <li><a href="#menu">Меню</a></li>
+              <li><a href="#stats">Расчет</a></li>
+              <li><a href="#delivery">Доставка</a></li>
+            </ul>
+          </nav>
+          <a class="cart-link" href="order.html">
+            <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+            Оформить
+          </a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap container-fluid">
+      <input class="filter" type="radio" name="category" id="cat0" value="0" aria-label="Все" checked />
+      <input class="filter" type="radio" name="category" id="cat1" value="1" aria-label="Сеты" />
+      <input class="filter" type="radio" name="category" id="cat2" value="2" aria-label="Роллы" />
+      <input class="filter" type="radio" name="category" id="cat4" value="4" aria-label="Wok" />
+      <input class="filter" type="radio" name="category" id="cat5" value="5" aria-label="Напитки" />
+      <div class="bar">
+        <nav aria-label="Категории блюд">
+          <ul class="nav nav-pills pills">
+            <li><label for="cat0">Все</label></li>
+            <li><label for="cat1">Сеты</label></li>
+            <li><label for="cat2">Роллы</label></li>
+            <li><label for="cat4">Wok</label></li>
+            <li><label for="cat5">Напитки</label></li>
+          </ul>
+        </nav>
+        <div class="btn-group" role="group" aria-label="Перейти к разделу">
+          <a href="#delivery" class="btn btn-default">
+            <span class="glyphicon glyphicon-time" aria-hidden="true"></span>
+            Доставка
+          </a>
+          <a href="order.html" class="btn btn-default">К заказу</a>
+        </div>
+      </div>
+      <h2 id="menu">Все блюда</h2>
+      <div class="cards row" id="catalog">
+        <div class="tile group1 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/1.jpg" alt="Амигос" width="345" height="230" />
+            <h3>Амигос</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="sauce" name="sauce0" type="radio" value="0" checked />
+                  <span>васаби</span>
+                </label>
+                <label>
+                  <input class="sauce" name="sauce0" type="radio" value="1" />
+                  <span>соевый соус</span>
+                </label>
+              </div>
+              <div class="line">
+                <label>
+                  <input class="size" name="size0" type="radio" value="0" checked />
+                  <span>1 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size0" type="radio" value="1" />
+                  <span>2 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size0" type="radio" value="2" />
+                  <span>4 шт.</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">1200 ₽</span>
+                <span class="rate1">2400 ₽</span>
+                <span class="rate2">4800 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="tile group2 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/6.jpg" alt="Калифорния" width="345" height="230" />
+            <h3>Калифорния</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="sauce" name="sauce5" type="radio" value="0" checked />
+                  <span>васаби</span>
+                </label>
+                <label>
+                  <input class="sauce" name="sauce5" type="radio" value="1" />
+                  <span>соевый соус</span>
+                </label>
+              </div>
+              <div class="line">
+                <label>
+                  <input class="size" name="size5" type="radio" value="0" checked />
+                  <span>4 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size5" type="radio" value="1" />
+                  <span>8 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size5" type="radio" value="2" />
+                  <span>16 шт.</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">350 ₽</span>
+                <span class="rate1">700 ₽</span>
+                <span class="rate2">1400 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="tile group4 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/9.jpg" alt="Курица терияки с рисом" width="345" height="230" />
+            <h3>Курица терияки с рисом</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="size" name="size12" type="radio" value="0" checked />
+                  <span>1 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size12" type="radio" value="1" />
+                  <span>2 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size12" type="radio" value="2" />
+                  <span>4 шт.</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">290 ₽</span>
+                <span class="rate1">580 ₽</span>
+                <span class="rate2">1160 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="tile group1 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/4.jpg" alt="Острый сет" width="345" height="230" />
+            <h3>Острый сет</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="sauce" name="sauce8" type="radio" value="0" checked />
+                  <span>васаби</span>
+                </label>
+                <label>
+                  <input class="sauce" name="sauce8" type="radio" value="1" />
+                  <span>соевый соус</span>
+                </label>
+              </div>
+              <div class="line">
+                <label>
+                  <input class="size" name="size8" type="radio" value="0" checked />
+                  <span>3 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size8" type="radio" value="1" />
+                  <span>6 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size8" type="radio" value="2" />
+                  <span>12 шт.</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">330 ₽</span>
+                <span class="rate1">660 ₽</span>
+                <span class="rate2">1320 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="tile group2 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/7.jpg" alt="Ролл с беконом" width="345" height="230" />
+            <h3>Ролл с беконом</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="sauce" name="sauce4" type="radio" value="0" checked />
+                  <span>васаби</span>
+                </label>
+                <label>
+                  <input class="sauce" name="sauce4" type="radio" value="1" />
+                  <span>соевый соус</span>
+                </label>
+              </div>
+              <div class="line">
+                <label>
+                  <input class="size" name="size4" type="radio" value="0" checked />
+                  <span>4 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size4" type="radio" value="1" />
+                  <span>8 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size4" type="radio" value="2" />
+                  <span>16 шт.</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">200 ₽</span>
+                <span class="rate1">400 ₽</span>
+                <span class="rate2">800 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="tile group1 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/2.jpg" alt="Клаб хаус" width="345" height="230" />
+            <h3>Клаб хаус</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="sauce" name="sauce1" type="radio" value="0" checked />
+                  <span>васаби</span>
+                </label>
+                <label>
+                  <input class="sauce" name="sauce1" type="radio" value="1" />
+                  <span>соевый соус</span>
+                </label>
+              </div>
+              <div class="line">
+                <label>
+                  <input class="size" name="size1" type="radio" value="0" checked />
+                  <span>1 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size1" type="radio" value="1" />
+                  <span>2 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size1" type="radio" value="2" />
+                  <span>4 шт.</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">1000 ₽</span>
+                <span class="rate1">2000 ₽</span>
+                <span class="rate2">4000 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="tile group4 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/10.jpg" alt="Овощи с лапшой удон" width="345" height="230" />
+            <h3>Овощи с лапшой удон</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="size" name="size13" type="radio" value="0" checked />
+                  <span>1 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size13" type="radio" value="1" />
+                  <span>2 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size13" type="radio" value="2" />
+                  <span>4 шт.</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">340 ₽</span>
+                <span class="rate1">680 ₽</span>
+                <span class="rate2">1360 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="tile group5 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/11.jpg" alt='Вишневый сок "Я"' width="345" height="230" />
+            <h3>Вишневый сок "Я"</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="size" name="size18" type="radio" value="0" checked />
+                  <span>0,5 л</span>
+                </label>
+                <label>
+                  <input class="size" name="size18" type="radio" value="1" />
+                  <span>1 л</span>
+                </label>
+                <label>
+                  <input class="size" name="size18" type="radio" value="2" />
+                  <span>2 л</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">190 ₽</span>
+                <span class="rate1">280 ₽</span>
+                <span class="rate2">390 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="tile group2 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/8.jpg" alt="Курица BBQ" width="345" height="230" />
+            <h3>Курица BBQ</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="sauce" name="sauce6" type="radio" value="0" checked />
+                  <span>васаби</span>
+                </label>
+                <label>
+                  <input class="sauce" name="sauce6" type="radio" value="1" />
+                  <span>соевый соус</span>
+                </label>
+              </div>
+              <div class="line">
+                <label>
+                  <input class="size" name="size6" type="radio" value="0" checked />
+                  <span>4 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size6" type="radio" value="1" />
+                  <span>8 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size6" type="radio" value="2" />
+                  <span>16 шт.</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">300 ₽</span>
+                <span class="rate1">600 ₽</span>
+                <span class="rate2">1200 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="tile group1 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/5.jpg" alt="Запеченный сет" width="345" height="230" />
+            <h3>Запеченный сет</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="sauce" name="sauce9" type="radio" value="0" checked />
+                  <span>васаби</span>
+                </label>
+                <label>
+                  <input class="sauce" name="sauce9" type="radio" value="1" />
+                  <span>соевый соус</span>
+                </label>
+              </div>
+              <div class="line">
+                <label>
+                  <input class="size" name="size9" type="radio" value="0" checked />
+                  <span>3 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size9" type="radio" value="1" />
+                  <span>6 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size9" type="radio" value="2" />
+                  <span>12 шт.</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">300 ₽</span>
+                <span class="rate1">600 ₽</span>
+                <span class="rate2">1200 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="tile group1 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/3.jpg" alt="Мега-сет" width="345" height="230" />
+            <h3>Мега-сет</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="sauce" name="sauce3" type="radio" value="0" checked />
+                  <span>васаби</span>
+                </label>
+                <label>
+                  <input class="sauce" name="sauce3" type="radio" value="1" />
+                  <span>соевый соус</span>
+                </label>
+              </div>
+              <div class="line">
+                <label>
+                  <input class="size" name="size3" type="radio" value="0" checked />
+                  <span>1 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size3" type="radio" value="1" />
+                  <span>2 шт.</span>
+                </label>
+                <label>
+                  <input class="size" name="size3" type="radio" value="2" />
+                  <span>4 шт.</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">1300 ₽</span>
+                <span class="rate1">2600 ₽</span>
+                <span class="rate2">5200 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="tile group5 col-xs-12 col-sm-6 col-md-4 col-lg-3">
+          <article class="dish">
+            <img class="photo" src="img/12.jpg" alt="Зеленый чай Lipton Ice Tea" width="345" height="230" />
+            <h3>Зеленый чай Lipton Ice Tea</h3>
+            <div class="options">
+              <div class="line">
+                <label>
+                  <input class="size" name="size16" type="radio" value="0" checked />
+                  <span>0,5 л</span>
+                </label>
+                <label>
+                  <input class="size" name="size16" type="radio" value="1" />
+                  <span>1 л</span>
+                </label>
+                <label>
+                  <input class="size" name="size16" type="radio" value="2" />
+                  <span>2 л</span>
+                </label>
+              </div>
+            </div>
+            <div class="buy">
+              <div class="price">
+                <span class="rate0">180 ₽</span>
+                <span class="rate1">250 ₽</span>
+                <span class="rate2">350 ₽</span>
+              </div>
+              <a class="cta btn" href="order.html">
+                <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                Заказать
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <section class="box" id="stats">
+        <h2>Расчет стоимости</h2>
+        <form id="calc" class="stats-line">
+          <label>
+            Цены блюд через пробел
+            <input class="form-control" id="prices" value="1200 350 290 330" aria-describedby="calc-error" />
+          </label>
+          <button type="submit" class="btn cta">Рассчитать</button>
+        </form>
+        <p id="calc-error" class="errors" role="alert"></p>
+        <div class="metrics" aria-live="polite">
+          <span>
+            Сумма
+            <b id="sum"></b>
+          </span>
+          <span>
+            Минимальная цена
+            <b id="min"></b>
+          </span>
+          <span>
+            Средняя цена
+            <b id="average"></b>
+          </span>
+        </div>
+      </section>
+      <section class="box" id="delivery">
+        <hr class="short" />
+        <h2>Доставка и самовывоз</h2>
+        <div class="row">
+          <div class="col-sm-7">
+            <h3>Как заказать</h3>
+            <ol>
+              <li>Выберите блюда и размер порции.</li>
+              <li>Укажите способ получения заказа.</li>
+              <li>Оплатите заказ при получении.</li>
+            </ol>
+          </div>
+          <div class="col-sm-5">
+            <h3>Ресторан на проспекте Мира, 15</h3>
+            <ul>
+              <li>Ежедневно с 10:00 до 22:00</li>
+              <li>Оплата картой или наличными</li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <p>Готовим после оформления заказа. К суши и роллам можно выбрать васаби или соевый соус.</p>
+        <p class="note">При самовывозе назовите номер заказа на кассе.</p>
+        <div class="table-responsive">
+          <table class="table table-striped table-hover">
+            <caption>Время и стоимость</caption>
+            <thead>
+              <tr>
+                <th scope="col">Получение</th>
+                <th scope="col">Ожидание</th>
+                <th scope="col">Стоимость</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Самовывоз</td>
+                <td>от 20 минут</td>
+                <td>Бесплатно</td>
+              </tr>
+              <tr>
+                <td>Заказ меньше 1 000 ₽</td>
+                <td>от 40 минут</td>
+                <td>150 ₽</td>
+              </tr>
+              <tr>
+                <td>Заказ от 1 000 ₽</td>
+                <td>от 40 минут</td>
+                <td>Бесплатно</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+    <footer id="partners">
+      <div class="wrap foot">
+        <div>
+          <strong>Wok And Rolls</strong>
+          <p>© 2023 Wok And Rolls</p>
+          <p>Учебный сайт</p>
+        </div>
+        <div>
+          <strong>Меню</strong>
+          <ul>
+            <li><a href="index.html#menu">Все блюда</a></li>
+            <li><a href="index.html#delivery">Доставка и самовывоз</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Другие рестораны</strong>
+          <ul>
+            <li><a href="https://dostaevsky.ru/">Достаевский</a></li>
+            <li><a href="https://www.yakitoriya.ru/">Якитория</a></li>
+            <li><a href="https://sushiwok.ru/">Суши Wok</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <a class="up" href="#top" aria-label="Наверх">↑</a>
+    <script src="prices.js"></script>
+    <script src="stats.js"></script>
+  </body>
+</html>
