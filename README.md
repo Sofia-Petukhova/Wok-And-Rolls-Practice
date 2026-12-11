@@ -15,3 +15,4 @@
 - [3. Позиционирование](practice-03/)
 - [4. Bootstrap](practice-04/)
 - [6. Функции](practice-06/README.md)
+- [7. События](practice-07/README.md)
