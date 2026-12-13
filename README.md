@@ -16,3 +16,4 @@
 - [4. Bootstrap](practice-04/)
 - [6. Функции](practice-06/README.md)
 - [7. События](practice-07/README.md)
+- [8. Объекты](practice-08/README.md)
