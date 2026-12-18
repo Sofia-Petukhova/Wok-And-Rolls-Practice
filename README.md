@@ -19,3 +19,4 @@
 - [8. Объекты](practice-08/README.md)
 - [9. Работа с DOM](practice-09/README.md)
 - [10. Форма заказа](practice-10/README.md)
+- [11. jQuery](practice-11/README.md)
