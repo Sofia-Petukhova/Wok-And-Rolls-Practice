@@ -20,3 +20,4 @@
 - [9. Работа с DOM](practice-09/README.md)
 - [10. Форма заказа](practice-10/README.md)
 - [11. jQuery](practice-11/README.md)
+- [12. Анимация в jQuery](practice-12/README.md)
